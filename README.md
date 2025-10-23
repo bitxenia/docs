@@ -7,7 +7,7 @@ Our work combines **research and implementation** to evaluate how modern peer-to
 
 Here you’ll find detailed explanations of how we designed, built, and deployed different **peer-to-peer infrastructures**, focusing on two major technological ecosystems:
 
-- **IPFS** and its related protocols (libp2p, OrbitDB, ENS), used to build decentralized file systems and application layers.  
+- **IPFS** and its related protocols (IPFS Cluster, IPNS, libp2p), along with higher-level frameworks such as OrbitDB, used to build decentralized file systems and application layers.
 - **Blockchain / Ethereum**, used to explore smart contracts, decentralized storage (Swarm), and name resolution (ENS).
 
 ## What you’ll find here
@@ -19,7 +19,7 @@ The documentation is organized into sections, following a logical path from conc
 
 - **[IPFS Ecosystem](ipfs/README.md)**  
   - **[Deployment Infrastructure](ipfs/deployment/README.md)**  
-    How we host and replicate applications using IPFS Clusters, IPNS, and ENS.  
+    How we host and replicate applications using IPFS Cluster, IPNS, and ENS.  
   - **[Application Infrastructure (AstraDB)](ipfs/application/README.md)**  
     How we use OrbitDB and libp2p to manage distributed state and data.
 
