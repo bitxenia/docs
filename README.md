@@ -5,11 +5,6 @@ This repository contains the **official documentation and technical references**
 Bitxenia was born from the idea that the Internet should be **open, collaborative, and collectively maintained**.  
 Our work combines **research and implementation** to evaluate how modern peer-to-peer technologies can replace traditional centralized cloud infrastructures, enabling communities to host and evolve their own software.
 
-This documentation is based on the research project  
-**_“Ecosystem Analysis for the Implementation of Platform-as-a-Service Architectures for Community, Distributed, and Decentralized Applications.”_**,  
-whose complete results are published in the final report  
-[*Ecosystem Analysis for Community-Oriented Platform-as-a-Service* (PDF)](https://github.com/bitxenia/informe-final/releases/download/1.0.2/informe-final.pdf) — available **in Spanish** as *“Análisis de ecosistemas para la implementación de plataformas como servicio para despliegue de aplicaciones comunitarias, distribuidas y descentralizadas.”*
-
 Here you’ll find detailed explanations of how we designed, built, and deployed different **peer-to-peer infrastructures**, focusing on two major technological ecosystems:
 
 - **IPFS** and its related protocols (libp2p, OrbitDB, ENS), used to build decentralized file systems and application layers.  
@@ -46,7 +41,7 @@ The project explores alternative infrastructures for the development and deploym
 The complete findings, methodologies, and evaluations are detailed in the final report:
 
 📄 **Final Report (Spanish PDF)**  
-[*Ecosystem Analysis for Community-Oriented Platform-as-a-Service*](https://github.com/bitxenia/informe-final/releases/download/1.0.2/informe-final.pdf)
+[*Ecosystem Analysis for the Implementation of Platform-as-a-Service Architectures for Community, Distributed, and Decentralized Applications*](https://github.com/bitxenia/informe-final/releases/download/1.0.2/informe-final.pdf)
 
 > *“Análisis de ecosistemas para la implementación de plataformas como servicio para despliegue de aplicaciones comunitarias, distribuidas y descentralizadas.”*
 
