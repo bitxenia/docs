@@ -17,16 +17,16 @@ Here you’ll find detailed explanations of how we designed, built, and deployed
 
 The documentation is divided into several sections, following a progressive path from conceptual foundations to implementation details:
 
-- **[Introduction](introduction/README.md)**  
+- **[Introduction](introduction.md)**  
   Overview of the motivation, goals, and principles behind Bitxenia.
 
-- **[IPFS Ecosystem](ipfs/README.md)**  
-  - **[Deployment Infrastructure](ipfs/deployment/README.md):** how we host and replicate applications using IPFS Clusters, IPNS, and ENS.  
-  - **[Application Infrastructure (AstraDB)](ipfs/application/README.md):** how we use OrbitDB and libp2p to manage distributed state and data.
+- **[IPFS Ecosystem](ipfs/README.md)**
+  - **[Deployment Infrastructure](ipfs/deployment_infraestructure.md):** how we host and replicate applications using IPFS Clusters, IPNS, and ENS.  
+  - **[Application Infrastructure (AstraDB)](ipfs/deployment_infraestructure.md):** how we use OrbitDB and libp2p to manage distributed state and data.
 
 - **[Blockchain Ecosystem](blockchain/README.md)**  
-  - **[Swarm](blockchain/swarm/README.md):** decentralized storage over Ethereum.  
-  - **[Ethereum](blockchain/ethereum/README.md):** smart contracts and naming services that complement IPFS-based systems.
+  - **[Swarm](blockchain/swarm.md):** decentralized storage over Ethereum.  
+  - **[Ethereum](blockchain/ethereum.md):** smart contracts and naming services that complement IPFS-based systems.
 
-- **[User Interfaces](interfaces/README.md)**  
+- **[User Interfaces](user_interfaces.md)**  
   How the decentralized backend connects to accessible front-end layers.
