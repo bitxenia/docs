@@ -6,7 +6,9 @@ Bitxenia was born from the idea that the Internet should be **open, collaborativ
 Our work combines **research and implementation** to evaluate how modern peer-to-peer technologies can replace traditional centralized cloud infrastructures, enabling communities to host and evolve their own software.
 
 This documentation is based on the research project  
-**_“Ecosystem Analysis for the Implementation of Platform-as-a-Service Architectures for Community, Distributed, and Decentralized Applications.”_**
+**_“Ecosystem Analysis for the Implementation of Platform-as-a-Service Architectures for Community, Distributed, and Decentralized Applications.”_**,  
+whose complete results are published in the final report  
+[*Ecosystem Analysis for Community-Oriented Platform-as-a-Service* (PDF)](https://github.com/bitxenia/informe-final/releases/download/1.0.2/informe-final.pdf) — available **in Spanish** as *“Análisis de ecosistemas para la implementación de plataformas como servicio para despliegue de aplicaciones comunitarias, distribuidas y descentralizadas.”*
 
 Here you’ll find detailed explanations of how we designed, built, and deployed different **peer-to-peer infrastructures**, focusing on two major technological ecosystems:
 
@@ -30,3 +32,18 @@ The documentation is organized into sections, following a logical path from conc
 
 - **[User Interfaces](user_interfaces.md)**  
   How decentralized backends connect to accessible and user-friendly front-end layers.
+
+## Research Background
+
+This documentation originates from a research project developed as part of the academic work behind Bitxenia.  
+The project explores alternative infrastructures for the development and deployment of **community-based, distributed, and decentralized applications**, focusing on how peer-to-peer technologies can serve as the foundation for community-managed services.
+
+The complete findings, methodologies, and evaluations are detailed in the final report:
+
+📄 **Final Report (Spanish PDF)**  
+[*Ecosystem Analysis for Community-Oriented Platform-as-a-Service*](https://github.com/bitxenia/informe-final/releases/download/1.0.2/informe-final.pdf)
+
+> *“Análisis de ecosistemas para la implementación de plataformas como servicio para despliegue de aplicaciones comunitarias, distribuidas y descentralizadas.”*
+
+The report — written in **Spanish** — includes an in-depth analysis of existing decentralized ecosystems (such as IPFS, Ethereum, and Swarm), a comparison between them, and multiple experimental implementations.  
+This documentation expands upon that research, organizing its practical components, technical setups, and case studies in a structured format for continued exploration and collaboration.
