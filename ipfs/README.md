@@ -56,5 +56,5 @@ Each new application can be deployed over the same foundational components, redu
 
 ## In this section
 
-- **[Deployment Infrastructure](deployment_infrastructure.md)** — technical implementation of collaborative hosting using IPFS clusters and IPNS.  
-- **[Application Infrastructure (AstraDB)](application_infrastructure.md)** — design of a distributed data layer with OrbitDB and libp2p for real-time, community-managed applications.
+- **[Deployment Infrastructure](deployment/README.md)** — technical implementation of collaborative hosting using IPFS clusters and IPNS.  
+- **[Application Infrastructure (AstraDB)](application/README.md)** — design of a distributed data layer with OrbitDB and libp2p for real-time, community-managed applications.
