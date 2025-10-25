@@ -170,3 +170,8 @@ IPFS Cluster operation requires port 9096 to be open for inter-node communicatio
 
 The solution allows deploying a trusted node through a single command (**make up**), which automatically handles the monitoring, deployment, and publication of the content on **IPFS**. Although it is optimized for web applications, the tool is agnostic regarding content type, making it equally suitable for documentation, static resources, or repositories.  
 Combined with an **ENS** record and a compatible **gateway**, this solution provides a user experience comparable to that of a modern **HTTP server**, while offering the inherent advantages of a **community-driven, decentralized, and low-cost infrastructure**.
+
+## Further Reading
+
+With the deployment environment established, the following section introduces the [**Application Infrastructure**](https://github.com/bitxenia/docs/blob/main/ipfs/application/README.md), detailing how the application logic, shared state, and peer connections among users operate.
+
