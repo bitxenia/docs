@@ -131,7 +131,7 @@ Sequence diagram for the case in which the *watcher* detects a change. Note that
 
 <img src="https://github.com/user-attachments/assets/7defb56a-d9dd-4cc7-9427-21c4129aeee3"
      alt="Watcher sequence diagram"
-     width="65%" />
+     width="55%" />
 
 ### IPNS Key Management
 
@@ -174,4 +174,5 @@ Combined with an **ENS** record and a compatible **gateway**, this solution prov
 ## Further Reading
 
 With the deployment environment established, the following section introduces the [**Application Infrastructure**](https://github.com/bitxenia/docs/blob/main/ipfs/application/README.md), detailing how the application logic, shared state, and peer connections among users operate.
+
 
